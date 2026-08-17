@@ -25,7 +25,6 @@ This project implements a **Two-Agent Pipeline** using Google's Gemini Flash mod
 
 ```text
 ├── src/
-│   ├── config/          # Centralized environment variables validation
 │   ├── controllers/     # Request parsing and HTTP responses
 │   ├── middlewares/     # Custom error handling and Multer PDF validation
 │   ├── routes/          # Express router configurations
